@@ -1,0 +1,19 @@
+Question,Type,Option 1,Option 2,Option 3,Option 4,Option 5,Option 6,Correct,Points,Feedback
+Which method is the entry point of a Java program?,MULTIPLE_CHOICE,public static void main(String[] args),public void start(),static int run(),void init(String[] a),,,public static void main(String[] args),1,The JVM starts execution at public static void main(String[] args).
+Which of these is NOT a primitive type in Java?,MULTIPLE_CHOICE,String,int,boolean,char,,,String,1,"String is a class. The eight primitives are byte, short, int, long, float, double, char and boolean."
+What is the default value of an int instance variable?,MULTIPLE_CHOICE,0,null,1,Undefined (compile error),,,0,1,Fields of numeric types default to 0. Local variables have no default.
+Java is platform independent because source code is compiled to bytecode that runs on the JVM.,MULTIPLE_CHOICE,True,False,,,,,True,1,Bytecode runs on any machine that has a JVM.
+What does the expression 10 / 4 evaluate to when both operands are int?,MULTIPLE_CHOICE,2,2.5,3,2.0,,,2,1,Integer division discards the fractional part.
+"What is printed by System.out.println(""5"" + 3 + 2);",MULTIPLE_CHOICE,532,10,82,Compile error,,,532,2,"Evaluation is left to right: ""5"" + 3 gives ""53"", then + 2 gives ""532""."
+Which OOP principle is achieved by using private fields with public getters and setters?,MULTIPLE_CHOICE,Encapsulation,Inheritance,Polymorphism,Recursion,,,Encapsulation,1,Encapsulation hides internal state and exposes controlled access.
+Which of the following are pillars of object-oriented programming?,CHECKBOX,Encapsulation,Inheritance,Polymorphism,Abstraction,Compilation,Serialization,Encapsulation | Inheritance | Polymorphism | Abstraction,2,"The four pillars are encapsulation, inheritance, polymorphism and abstraction."
+Which keyword is used to inherit from a class?,MULTIPLE_CHOICE,extends,implements,inherits,super,,,extends,1,A class uses extends for a superclass and implements for interfaces.
+A Java class can extend more than one class.,MULTIPLE_CHOICE,True,False,,,,,False,1,Java has single inheritance for classes; multiple interfaces can be implemented.
+Which block executes whether or not an exception is thrown?,MULTIPLE_CHOICE,finally,catch,throws,else,,,finally,1,finally is used for cleanup.
+Which of these is a checked exception?,MULTIPLE_CHOICE,IOException,NullPointerException,ArithmeticException,ArrayIndexOutOfBoundsException,,,IOException,2,IOException must be caught or declared. The others are unchecked (RuntimeException subclasses).
+Which keyword is used to manually throw an exception?,SHORT_ANSWER,,,,,,,throw,1,throw raises an exception object; throws declares it in a method signature.
+Which collection does not allow duplicate elements?,MULTIPLE_CHOICE,HashSet,ArrayList,LinkedList,ArrayDeque,,,HashSet,1,A Set stores unique elements.
+Which of these classes implement the List interface?,CHECKBOX,ArrayList,LinkedList,HashMap,HashSet,,,ArrayList | LinkedList,2,HashMap is a Map and HashSet is a Set.
+Which collection stores key-value pairs?,MULTIPLE_CHOICE,HashMap,ArrayList,HashSet,PriorityQueue,,,HashMap,1,Map implementations store key-value pairs.
+Which String method should you use to compare the contents of two strings?,SHORT_ANSWER,,,,,,,equals | equals(),1,== compares references; equals() compares content.
+What is the time complexity of binary search on a sorted array of n elements?,MULTIPLE_CHOICE,O(log n),O(n),O(n log n),O(1),,,O(log n),2,Each step halves the search range.
