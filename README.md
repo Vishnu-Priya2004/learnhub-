@@ -1,4 +1,4 @@
-# MIT Mysore E-Learning — E-Learning Platform with an Advanced Quiz Module
+#  — E-Learning Platform with an Advanced Quiz Module
 
 Python full-stack internship project: **Flask + SQLAlchemy + Jinja2 + vanilla JS** (SQLite by default).
 
